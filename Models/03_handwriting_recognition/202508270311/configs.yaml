@@ -1,0 +1,9 @@
+batch_size: 32
+height: 32
+learning_rate: 0.001
+max_text_length: 21
+model_path: Models/03_handwriting_recognition\202508270311
+train_epochs: 1000
+train_workers: 20
+vocab: -MOP#'y,F+E3wna*KBJX&SA1gZm.4xR/k?W2QD(8NioTb:rdLGc!7Vj0pUuzvlh"69Is5CfqeY);tH
+width: 128
